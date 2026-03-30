@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Angular build/cache output
+dist/
+.angular/cache/
+coverage/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE / Editor
+.vscode/
+
+# macOS
+.DS_Store
+
+# Env and local overrides
+.env
+.env.*
+!.env.example

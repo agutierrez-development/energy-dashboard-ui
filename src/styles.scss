@@ -1,0 +1,89 @@
+/* ===== CSS Custom Properties for Theming ===== */
+
+:root {
+  --brand-yellow: #FBCE07;
+  --brand-red: #DD1D21;
+  --brand-dark: #404040;
+  --gen-color: #3b82f6;
+  --con-color: #ec4899;
+  --export-color: #10b981;
+}
+
+/* ===== Light Theme ===== */
+body.light-theme {
+  --bg-primary: #f5f5f7;
+  --bg-secondary: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #6b7280;
+  --border-color: #e5e7eb;
+  --sidebar-bg: #1a1a2e;
+  --sidebar-text: #e0e0e0;
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-hover: rgba(255, 255, 255, 0.08);
+  --input-bg: #fafafa;
+  --hover-bg: #f3f4f6;
+  --danger-bg: #fef2f2;
+  --danger-text: #dc2626;
+  --gen-card-bg: #eff6ff;
+  --con-card-bg: #fdf2f8;
+  --export-card-bg: #ecfdf5;
+}
+
+/* ===== Dark Theme ===== */
+body.dark-theme {
+  --bg-primary: #111827;
+  --bg-secondary: #1f2937;
+  --text-primary: #f3f4f6;
+  --text-secondary: #9ca3af;
+  --border-color: #374151;
+  --sidebar-bg: #0f172a;
+  --sidebar-text: #cbd5e1;
+  --sidebar-border: rgba(255, 255, 255, 0.06);
+  --sidebar-hover: rgba(255, 255, 255, 0.06);
+  --input-bg: #1f2937;
+  --hover-bg: #374151;
+  --danger-bg: #451a1a;
+  --danger-text: #f87171;
+  --gen-card-bg: #1e293b;
+  --con-card-bg: #1e1a2e;
+  --export-card-bg: #1a2e1e;
+}
+
+/* ===== Global Reset & Base ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
